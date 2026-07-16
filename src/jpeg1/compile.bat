@@ -1,0 +1,1 @@
+javac -cp jpeg.jar;. -d bin src\dmms\jpeg\PPMReader.java

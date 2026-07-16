@@ -1,0 +1,1 @@
+java -cp jpeg.jar;bin dmms.jpeg.test.JPEGEncoder

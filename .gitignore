@@ -1,0 +1,28 @@
+# Java compiled
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+out/
+bin/
+build/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+.metadata/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.tar

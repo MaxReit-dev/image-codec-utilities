@@ -1,0 +1,1 @@
+javac -cp jpeg.jar;.c -d bin src\dmms\jpeg\*.java src\dmms\jpeg\spec\*.java
